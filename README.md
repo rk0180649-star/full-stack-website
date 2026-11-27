@@ -6,7 +6,7 @@ A full-stack job and internship portal web application built with a modular fron
 
 * **Live Deployment (Vercel):** [https://full-stack-website-brown.vercel.app/](https://full-stack-website-brown.vercel.app/)
 * **GitHub Repository:** [https://github.com/rk0180649-star/full-stack-website](https://github.com/rk0180649-star/full-stack-website)[span_3](start_span)[span_3](end_span)
-* **Portfolio:** [APNA_PORTFOLIO_LINK_YAHAN_PASTE_KAREIN](APNA_PORTFOLIO_LINK_YAHAN_PASTE_KAREIN)
+* **Portfolio:** [https://rk0180649-star.github.io/]
 
 ## Tech Stack
 
@@ -27,5 +27,5 @@ Free-tier backend and database services (such as MongoDB and Resend) may spin do
 ## Connect With Me
 
 * **GitHub:** [https://github.com/rk0180649-star](https://github.com/rk0180649-star)[span_6](start_span)[span_6](end_span)
-* **Portfolio:** [APNA_PORTFOLIO_LINK_YAHAN_PASTE_KAREIN](APNA_PORTFOLIO_LINK_YAHAN_PASTE_KAREIN)
+* **Portfolio:** [https://rk0180649-star.github.io/]
 *
