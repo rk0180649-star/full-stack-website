@@ -26,6 +26,6 @@ Free-tier backend and database services (such as MongoDB and Resend) may spin do
 
 ## Connect With Me
 
-* **GitHub:** [https://github.com/rk0180649-star](https://github.com/rk0180649-star)[span_6](start_span)[span_6](end_span)
+* **GitHub:** [https://github.com/rk0180649-star/my-practice-project][span_6](start_span)[span_6](end_span)
 * **Portfolio:** [https://rk0180649-star.github.io/]
 *
